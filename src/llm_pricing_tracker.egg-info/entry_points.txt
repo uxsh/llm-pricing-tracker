@@ -1,0 +1,2 @@
+[console_scripts]
+llm-pricing-etl = pipeline.run_pipeline:main

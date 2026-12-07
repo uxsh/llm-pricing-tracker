@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: llm-pricing-tracker
+Version: 0.1.0
+Summary: Daily LLM API pricing economics pipeline and dashboard
+Requires-Python: >=3.11
+Requires-Dist: duckdb>=1.1
+Requires-Dist: httpx>=0.27
+Requires-Dist: pandas>=2.2
+Requires-Dist: pydantic>=2.8
+Requires-Dist: streamlit>=1.40
+Provides-Extra: dev
+Requires-Dist: pytest>=8.3; extra == "dev"
+Requires-Dist: ruff>=0.8; extra == "dev"
